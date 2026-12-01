@@ -31,4 +31,4 @@ Construir una colección sólida de proyectos personales que sirvan como **portf
 
 ## 📫 Contacto
 
-[![Email](https://img.shields.io/badge/Email-Dale%20click!-181717?style=for-the-badge&logo=gmail&logoColor=white)](mailto:devfabk@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contactame-181717?style=for-the-badge&logo=gmail&logoColor=white)](mailto:devfabk@gmail.com)
